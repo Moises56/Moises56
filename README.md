@@ -110,7 +110,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Moises56&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&rank_icon=github" alt="GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moises56&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moises56&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&langs_count=8&hide=html,css" alt="Top languages" height="170"/>
 </p>
 
 <p align="center">
